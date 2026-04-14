@@ -1,0 +1,2 @@
+# Finans
+molyaviy va hamyonbob
